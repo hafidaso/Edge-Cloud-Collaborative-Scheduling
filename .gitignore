@@ -1,0 +1,26 @@
+# Binaries and build artifacts
+bin/
+*.o
+*.out
+*.exe
+*.dSYM/
+
+# OS and IDE files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and scratch output
+*.log
+trace.log
+err.txt
+exit_code.txt
+asan_*.txt
+debug_in.txt

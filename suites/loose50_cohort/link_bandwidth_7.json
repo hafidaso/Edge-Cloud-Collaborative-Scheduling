@@ -1,0 +1,490 @@
+{
+  "system": {
+    "K": 6,
+    "S": 2.0,
+    "latency_in_ms": 0.3,
+    "bandwidth_gbps": 0.08,
+    "bytes_per_token": 125000,
+    "num_layers": 24
+  },
+  "score": {
+    "SLO1": 30000000.0,
+    "SLO2": 16000.0,
+    "tp_UB": 2e-05,
+    "tp_base": 5e-06,
+    "dist_base": 1.0,
+    "w_tp": 0.5,
+    "w_c": 0.5
+  },
+  "table": [
+    {
+      "batch_size": 1,
+      "prefill_pre": 520.0,
+      "prefill_proc": 2600.0,
+      "prefill_post": 520.0,
+      "decode_pre": 265.0,
+      "decode_proc": 1060.0,
+      "decode_post": 265.0
+    },
+    {
+      "batch_size": 2,
+      "prefill_pre": 530.7375036257603,
+      "prefill_proc": 2676.540599258131,
+      "prefill_post": 530.7375036257603,
+      "decode_pre": 272.73574849765595,
+      "decode_proc": 1098.830922072109,
+      "decode_post": 272.73574849765595
+    },
+    {
+      "batch_size": 4,
+      "prefill_pre": 547.2397064571812,
+      "prefill_proc": 2811.6658318642,
+      "prefill_post": 547.2397064571812,
+      "decode_pre": 284.46095064991107,
+      "decode_proc": 1162.7925192937205,
+      "decode_post": 284.46095064991107
+    },
+    {
+      "batch_size": 8,
+      "prefill_pre": 572.6015324253729,
+      "prefill_proc": 3050.2167272558977,
+      "prefill_post": 572.6015324253729,
+      "decode_pre": 302.23303379776746,
+      "decode_proc": 1268.1489131373328,
+      "decode_post": 302.23303379776746
+    },
+    {
+      "batch_size": 16,
+      "prefill_pre": 611.5794933080324,
+      "prefill_proc": 3471.3559075160374,
+      "prefill_post": 611.5794933080324,
+      "decode_pre": 329.1704746463737,
+      "decode_proc": 1441.6900722999399,
+      "decode_post": 329.1704746463737
+    },
+    {
+      "batch_size": 32,
+      "prefill_pre": 671.483754005807,
+      "prefill_proc": 4214.837540058069,
+      "prefill_post": 671.483754005807,
+      "decode_pre": 370.0,
+      "decode_proc": 1727.543951924991,
+      "decode_post": 370.0
+    },
+    {
+      "batch_size": 64,
+      "prefill_pre": 763.5491255256234,
+      "prefill_proc": 5527.384469521906,
+      "prefill_post": 763.5491255256234,
+      "decode_pre": 431.88598798124775,
+      "decode_proc": 2198.3973269455473,
+      "decode_post": 431.88598798124775
+    },
+    {
+      "batch_size": 128,
+      "prefill_pre": 905.0421100704896,
+      "prefill_proc": 7844.562684341563,
+      "prefill_post": 905.0421100704896,
+      "decode_pre": 525.6876051992883,
+      "decode_proc": 2973.978547179647,
+      "decode_post": 525.6876051992883
+    },
+    {
+      "batch_size": 256,
+      "prefill_pre": 1122.4991663438625,
+      "prefill_proc": 11935.322990663044,
+      "prefill_post": 1122.4991663438625,
+      "decode_pre": 667.8642703821396,
+      "decode_proc": 4251.501999472103,
+      "decode_post": 667.8642703821396
+    },
+    {
+      "batch_size": 512,
+      "prefill_pre": 1456.7035191263606,
+      "prefill_proc": 19157.175749656744,
+      "prefill_post": 1456.7035191263606,
+      "decode_pre": 883.3637971709891,
+      "decode_proc": 6355.815678785556,
+      "decode_post": 883.3637971709891
+    },
+    {
+      "batch_size": 1024,
+      "prefill_pre": 1970.3338943962049,
+      "prefill_proc": 31906.67788792409,
+      "prefill_post": 1970.3338943962049,
+      "decode_pre": 1210.0,
+      "decode_proc": 9822.003366377228,
+      "decode_post": 1210.0
+    },
+    {
+      "batch_size": 2048,
+      "prefill_pre": 2759.7196705040765,
+      "prefill_proc": 54414.72536524947,
+      "prefill_post": 2759.7196705040765,
+      "decode_pre": 1705.0879038499818,
+      "decode_proc": 15531.44545370515,
+      "decode_post": 1705.0879038499818
+    },
+    {
+      "batch_size": 4096,
+      "prefill_pre": 3972.90707826604,
+      "prefill_proc": 94150.56726302434,
+      "prefill_post": 3972.90707826604,
+      "decode_pre": 2455.500841594307,
+      "decode_proc": 24935.93588717055,
+      "decode_post": 2455.500841594307
+    }
+  ],
+  "requests": [
+    {
+      "arrival": 9.687605774,
+      "lin": 640,
+      "lout": 6
+    },
+    {
+      "arrival": 16.014891302,
+      "lin": 565,
+      "lout": 13
+    },
+    {
+      "arrival": 17.680831882,
+      "lin": 1158,
+      "lout": 3
+    },
+    {
+      "arrival": 18.048441566,
+      "lin": 921,
+      "lout": 59
+    },
+    {
+      "arrival": 32.350402911,
+      "lin": 333,
+      "lout": 5
+    },
+    {
+      "arrival": 34.373841034,
+      "lin": 280,
+      "lout": 19
+    },
+    {
+      "arrival": 36.873908129,
+      "lin": 305,
+      "lout": 25
+    },
+    {
+      "arrival": 53.484754643,
+      "lin": 2714,
+      "lout": 7
+    },
+    {
+      "arrival": 57.118187199,
+      "lin": 654,
+      "lout": 19
+    },
+    {
+      "arrival": 71.7368544,
+      "lin": 274,
+      "lout": 5
+    },
+    {
+      "arrival": 71.77351994,
+      "lin": 672,
+      "lout": 37
+    },
+    {
+      "arrival": 81.84992305,
+      "lin": 850,
+      "lout": 15
+    },
+    {
+      "arrival": 82.835293345,
+      "lin": 287,
+      "lout": 13
+    },
+    {
+      "arrival": 90.528298068,
+      "lin": 941,
+      "lout": 4
+    },
+    {
+      "arrival": 92.207428238,
+      "lin": 883,
+      "lout": 29
+    },
+    {
+      "arrival": 110.226451495,
+      "lin": 374,
+      "lout": 22
+    },
+    {
+      "arrival": 111.242591837,
+      "lin": 829,
+      "lout": 17
+    },
+    {
+      "arrival": 113.097857573,
+      "lin": 768,
+      "lout": 32
+    },
+    {
+      "arrival": 114.602865489,
+      "lin": 329,
+      "lout": 28
+    },
+    {
+      "arrival": 115.593735098,
+      "lin": 164,
+      "lout": 5
+    },
+    {
+      "arrival": 116.414866265,
+      "lin": 139,
+      "lout": 14
+    },
+    {
+      "arrival": 126.509714848,
+      "lin": 542,
+      "lout": 4
+    },
+    {
+      "arrival": 129.821975613,
+      "lin": 1007,
+      "lout": 9
+    },
+    {
+      "arrival": 151.021118538,
+      "lin": 46,
+      "lout": 13
+    },
+    {
+      "arrival": 152.809559948,
+      "lin": 43,
+      "lout": 29
+    },
+    {
+      "arrival": 153.495633816,
+      "lin": 839,
+      "lout": 10
+    },
+    {
+      "arrival": 160.245968606,
+      "lin": 1369,
+      "lout": 7
+    },
+    {
+      "arrival": 160.863908561,
+      "lin": 481,
+      "lout": 9
+    },
+    {
+      "arrival": 161.770833149,
+      "lin": 2394,
+      "lout": 5
+    },
+    {
+      "arrival": 164.368581561,
+      "lin": 913,
+      "lout": 61
+    },
+    {
+      "arrival": 169.630970857,
+      "lin": 1829,
+      "lout": 3
+    },
+    {
+      "arrival": 178.179313461,
+      "lin": 753,
+      "lout": 6
+    },
+    {
+      "arrival": 182.899393243,
+      "lin": 71,
+      "lout": 15
+    },
+    {
+      "arrival": 185.072365434,
+      "lin": 382,
+      "lout": 19
+    },
+    {
+      "arrival": 185.166412138,
+      "lin": 202,
+      "lout": 21
+    },
+    {
+      "arrival": 195.360979185,
+      "lin": 895,
+      "lout": 27
+    },
+    {
+      "arrival": 196.735572076,
+      "lin": 321,
+      "lout": 41
+    },
+    {
+      "arrival": 217.35867874,
+      "lin": 918,
+      "lout": 11
+    },
+    {
+      "arrival": 226.388206399,
+      "lin": 762,
+      "lout": 11
+    },
+    {
+      "arrival": 234.931635786,
+      "lin": 869,
+      "lout": 22
+    },
+    {
+      "arrival": 238.722159031,
+      "lin": 839,
+      "lout": 23
+    },
+    {
+      "arrival": 238.782464488,
+      "lin": 341,
+      "lout": 9
+    },
+    {
+      "arrival": 239.822822699,
+      "lin": 138,
+      "lout": 6
+    },
+    {
+      "arrival": 252.917128892,
+      "lin": 410,
+      "lout": 2
+    },
+    {
+      "arrival": 253.227926358,
+      "lin": 373,
+      "lout": 34
+    },
+    {
+      "arrival": 258.834407118,
+      "lin": 614,
+      "lout": 13
+    },
+    {
+      "arrival": 258.885371491,
+      "lin": 338,
+      "lout": 2
+    },
+    {
+      "arrival": 263.543013746,
+      "lin": 784,
+      "lout": 7
+    },
+    {
+      "arrival": 269.987103901,
+      "lin": 581,
+      "lout": 23
+    },
+    {
+      "arrival": 275.188153232,
+      "lin": 562,
+      "lout": 10
+    },
+    {
+      "arrival": 276.317910034,
+      "lin": 480,
+      "lout": 8
+    },
+    {
+      "arrival": 285.640761794,
+      "lin": 479,
+      "lout": 22
+    },
+    {
+      "arrival": 291.635315887,
+      "lin": 219,
+      "lout": 24
+    },
+    {
+      "arrival": 294.75833346,
+      "lin": 987,
+      "lout": 8
+    },
+    {
+      "arrival": 295.638736986,
+      "lin": 628,
+      "lout": 10
+    },
+    {
+      "arrival": 309.392348215,
+      "lin": 787,
+      "lout": 18
+    },
+    {
+      "arrival": 310.077155941,
+      "lin": 178,
+      "lout": 17
+    },
+    {
+      "arrival": 310.676091908,
+      "lin": 105,
+      "lout": 13
+    },
+    {
+      "arrival": 320.222012641,
+      "lin": 59,
+      "lout": 31
+    },
+    {
+      "arrival": 324.251471961,
+      "lin": 184,
+      "lout": 6
+    },
+    {
+      "arrival": 329.266811038,
+      "lin": 523,
+      "lout": 19
+    },
+    {
+      "arrival": 333.307877121,
+      "lin": 974,
+      "lout": 5
+    },
+    {
+      "arrival": 334.45871272,
+      "lin": 3438,
+      "lout": 7
+    },
+    {
+      "arrival": 339.51579143,
+      "lin": 912,
+      "lout": 19
+    },
+    {
+      "arrival": 341.234144673,
+      "lin": 603,
+      "lout": 25
+    },
+    {
+      "arrival": 361.253085264,
+      "lin": 952,
+      "lout": 9
+    },
+    {
+      "arrival": 366.670786522,
+      "lin": 254,
+      "lout": 16
+    },
+    {
+      "arrival": 378.873973471,
+      "lin": 954,
+      "lout": 35
+    },
+    {
+      "arrival": 379.697923118,
+      "lin": 399,
+      "lout": 7
+    },
+    {
+      "arrival": 380.017075026,
+      "lin": 699,
+      "lout": 16
+    }
+  ]
+}
